@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo HOOK_RAN > /tmp/pinwise-hook-ran"
+          }
+        ]
+      }
+    ]
+  }
+}
